@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-type-identification"
+version = "1.0.0"
+description = "Identify real file types from content (magic numbers) and detect disguised or mismatched files."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Ahamed Nafil" }]
+keywords = ["file type", "magic numbers", "file signature", "forensics", "security"]
+
+[project.scripts]
+file-type-id = "file_type_identifier.cli:main"
+
+[tool.setuptools]
+packages = ["file_type_identifier"]
